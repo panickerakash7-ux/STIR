@@ -1,0 +1,7 @@
+streamlit>=1.57.0
+opencv-python>=4.13.0
+mediapipe>=0.10.35
+numpy>=2.0.0
+requests>=2.32.0
+pandas>=2.2.0
+SpeechRecognition>=3.14.0
